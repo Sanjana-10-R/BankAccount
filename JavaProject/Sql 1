@@ -1,0 +1,24 @@
+CREATE TABLE ACCOUNT_TBL(
+Account_Number Varchar2(10) PRIMARY,
+Customer_Name Varchar2(15),
+Balance Number(10,2)
+);
+INSERT INTO Account_TBL('1234567890', 'Reddy',8000);
+INSERT INTO Account_TBL('1234567891', 'Mahesh',0);
+INSERT INTO Account_TBL('1234567892', 'Dhanu',100);
+INSERT INTO Account_TBL('1234567893', 'Sam',500);
+
+CREATE TABLE TRANSFER_TBL(
+Transaction_ID Number(4) PRIMARY,
+Account_Number Varchar2(10),
+Beneficiary _account_number Varchar2(10),
+
+ALTER TABLE TRANSFER_TBL(
+Transaction_Date Date,
+Transaction_Amount Number(10,2)
+
+
+create sequence transactionId_seq
+START WITH 1000
+MINVALUE 9999
+INCREMENT BY 1;
